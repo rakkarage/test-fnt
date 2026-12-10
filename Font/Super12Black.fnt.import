@@ -2,15 +2,16 @@
 
 importer="font_data_bmfont"
 type="FontFile"
-uid="uid://daqxyaeen27rn"
-valid=false
+uid="uid://dr25bf1cm7exc"
+path="res://.godot/imported/Super12Black.fnt-2f7aa32cffcf3c601f6443acf54903ec.fontdata"
 
 [deps]
 
 source_file="res://Font/Super12Black.fnt"
+dest_files=["res://.godot/imported/Super12Black.fnt-2f7aa32cffcf3c601f6443acf54903ec.fontdata"]
 
 [params]
 
 fallbacks=[]
 compress=true
-scaling_mode=1
+scaling_mode=2
