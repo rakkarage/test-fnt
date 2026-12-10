@@ -7,6 +7,7 @@ const SAMPLE := "The quick brown fox jumps over 0123456789!?"
 
 const TINTS := [
 	{"name": "White",     "color": Color(1.0, 1.0, 1.0)},
+	{"name": "Black",     "color": Color(0.0, 0.0, 0.0)},
 	{"name": "Cream",     "color": Color(1.0, 0.95, 0.8)},
 	{"name": "Gold",      "color": Color(1.0, 0.85, 0.35)},
 	{"name": "Mint",      "color": Color(0.6, 1.0, 0.75)},
