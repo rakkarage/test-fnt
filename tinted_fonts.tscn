@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://5q7v2ndcmn88"]
+
+[ext_resource type="Script" uid="uid://byu3se71xqa4o" path="res://tinted_fonts.gd" id="1_tint"]
+
+[node name="TintedFonts" type="Control" unique_id=1433946058]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tint")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1242034278]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.08, 0.1, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=912518614]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=482464418]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MarginTop" type="Control" parent="ScrollContainer/VBoxContainer" unique_id=1059233911]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="Title" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=30846564]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.95, 0.95, 1)
+text = "  Tinted Bitmap Fonts"
+
+[node name="Subtitle" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=172905794]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+text = "  Same fonts, different tints and scales (font_color tint applied to all fonts)."
+
+[node name="TintGrid" type="GridContainer" parent="ScrollContainer/VBoxContainer" unique_id=384893577]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 11
