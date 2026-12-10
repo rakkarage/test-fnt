@@ -1,0 +1,16 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://daqxyaeen27rn"
+valid=false
+
+[deps]
+
+source_file="res://Font/Super12Black.fnt"
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=1
