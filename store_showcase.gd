@@ -2,9 +2,9 @@
 extends Control
 
 const FONTS := [
-	{"name": "SuperWhite", "path": "res://Font/SuperWhite.fnt", "base": 12, "tintable": true},
-	{"name": "SuperBlack", "path": "res://Font/SuperBlack.fnt", "base": 12, "tintable": false},
-	{"name": "Venice", "path": "res://Font/Venice.fnt", "base": 16, "tintable": true},
+	{"name": "SuperWhite", "path": "res://Font/Super14White.fnt", "base": 14, "tintable": true},
+	{"name": "SuperBlack", "path": "res://Font/Super14Black.fnt", "base": 14, "tintable": false},
+	{"name": "Venice", "path": "res://Font/Venice19.fnt", "base": 19, "tintable": true},
 ]
 
 const STRINGS := [
