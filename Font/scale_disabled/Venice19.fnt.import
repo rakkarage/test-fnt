@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://bsc4le0disa"
+path="res://.godot/imported/Venice19.fnt-ee657b2000835b695d2ccf484fd64b6c.fontdata"
+
+[deps]
+
+source_file="res://Font/scale_disabled/Venice19.fnt"
+dest_files=["res://.godot/imported/Venice19.fnt-ee657b2000835b695d2ccf484fd64b6c.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=0
