@@ -2,9 +2,9 @@
 extends Control
 
 const FONTS := [
-	{"name": "Super12White", "path": "res://Font/Super12White.fnt", "base": 12, "tintable": true},
-	{"name": "Super12Black", "path": "res://Font/Super12Black.fnt", "base": 12, "tintable": false},
-	{"name": "Venice16",     "path": "res://Font/Venice16.fnt",     "base": 16, "tintable": true},
+	{"name": "SuperWhite", "path": "res://Font/SuperWhite.fnt", "base": 12, "tintable": true},
+	{"name": "SuperBlack", "path": "res://Font/SuperBlack.fnt", "base": 12, "tintable": false},
+	{"name": "Venice", "path": "res://Font/Venice.fnt", "base": 16, "tintable": true},
 ]
 
 const STRINGS := [
@@ -19,9 +19,9 @@ const STRINGS := [
 	"Godot 4",
 	"Pixel Perfect",
 	"TINTED",
-	"Super12White",
-	"Super12Black",
-	"Venice16",
+	"SuperWhite",
+	"SuperBlack",
+	"Venice",
 	"*.fnt + *.png",
 	"Sharp & Clean",
 	"Retro Style",
@@ -115,7 +115,7 @@ func _build():
 		if entry.tintable:
 			label.add_theme_color_override("font_color", tint)
 		else:
-			# Super12Black: visible as dark text; give it a light/dark mix via modulate
+			# SuperBlack: visible as dark text; give it a light/dark mix via modulate
 			# to add some variety without pretending it tints.
 			if tint.get_luminance() < 0.25:
 				label.add_theme_color_override("font_color", Color(0.15, 0.15, 0.15))

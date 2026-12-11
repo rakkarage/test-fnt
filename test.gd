@@ -24,9 +24,9 @@ func _build_grid():
 		child.queue_free()
 
 	var fonts := [
-		{"name": "Super12Black", "path": "res://Font/Super12Black.fnt", "base": 12},
-		{"name": "Super12White", "path": "res://Font/Super12White.fnt", "base": 12},
-		{"name": "Venice16", "path": "res://Font/Venice16.fnt", "base": 16},
+		{"name": "SuperBlack", "path": "res://Font/SuperBlack.fnt", "base": 12},
+		{"name": "SuperWhite", "path": "res://Font/SuperWhite.fnt", "base": 12},
+		{"name": "Venice", "path": "res://Font/Venice.fnt", "base": 16},
 	]
 	var scales := [1, 2, 4]
 

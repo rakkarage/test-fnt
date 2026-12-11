@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://d2frnrlkn0ral"]
 
 [ext_resource type="Script" uid="uid://bcpdb3k36ji65" path="res://pixel_font.gd" id="1_h4q3r"]
-[ext_resource type="FontFile" uid="uid://bafxu0ve0uy3c" path="res://Font/Venice16.fnt" id="2_hd7a2"]
+[ext_resource type="FontFile" uid="uid://bvrjq3f7muvwy" path="res://Font/Venice.fnt" id="2_hd7a2"]
 
 [sub_resource type="Image" id="Image_0t6oh"]
 data = {
@@ -535,17 +535,17 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer" unique_id=1852346058]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1033663871]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1033663871]
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=230042226]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=230042226]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -555,19 +555,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer2" unique_id=826526338]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1131554608]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1131554608]
 modulate = Color(1, 0.3019608, 0.3019608, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=5647835]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=5647835]
 modulate = Color(1, 0.3019608, 0.3019608, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -577,19 +577,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer3" unique_id=2108262032]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer3/VBoxContainer" unique_id=98619630]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer3/VBoxContainer" unique_id=98619630]
 modulate = Color(1, 0.6, 0.2, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer3/VBoxContainer" unique_id=1684623696]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer3/VBoxContainer" unique_id=1684623696]
 modulate = Color(1, 0.6, 0.2, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -599,19 +599,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer4" unique_id=2139533056]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer4/VBoxContainer" unique_id=637888769]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer4/VBoxContainer" unique_id=637888769]
 modulate = Color(1, 0.9019608, 0.3019608, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer4/VBoxContainer" unique_id=1021691915]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer4/VBoxContainer" unique_id=1021691915]
 modulate = Color(1, 0.9019608, 0.3019608, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -621,19 +621,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer5" unique_id=463062522]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer5/VBoxContainer" unique_id=1638528175]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer5/VBoxContainer" unique_id=1638528175]
 modulate = Color(0.4, 0.9019608, 0.4, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer5/VBoxContainer" unique_id=1925872255]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer5/VBoxContainer" unique_id=1925872255]
 modulate = Color(0.4, 0.9019608, 0.4, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -643,19 +643,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer6" unique_id=39647618]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer6/VBoxContainer" unique_id=1174940728]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer6/VBoxContainer" unique_id=1174940728]
 modulate = Color(0.3019608, 0.8509804, 0.9490196, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer6/VBoxContainer" unique_id=67485517]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer6/VBoxContainer" unique_id=67485517]
 modulate = Color(0.3019608, 0.8509804, 0.9490196, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -665,19 +665,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer7" unique_id=1264717045]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer7/VBoxContainer" unique_id=542961832]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer7/VBoxContainer" unique_id=542961832]
 modulate = Color(0.3019608, 0.54901963, 1, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer7/VBoxContainer" unique_id=1008977593]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer7/VBoxContainer" unique_id=1008977593]
 modulate = Color(0.3019608, 0.54901963, 1, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -687,19 +687,19 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer8" unique_id=1768975116]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer8/VBoxContainer" unique_id=1456495882]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer8/VBoxContainer" unique_id=1456495882]
 modulate = Color(0.6, 0.4, 1, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer8/VBoxContainer" unique_id=570020145]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer8/VBoxContainer" unique_id=570020145]
 modulate = Color(0.6, 0.4, 1, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
@@ -709,18 +709,18 @@ layout_mode = 2
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/PanelContainer9" unique_id=1979205102]
 layout_mode = 2
 
-[node name="Super12White" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer9/VBoxContainer" unique_id=1432610125]
+[node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer9/VBoxContainer" unique_id=1432610125]
 modulate = Color(1, 0.4, 0.8, 1)
 layout_mode = 2
 theme_override_fonts/font = SubResource("FontFile_c6xj6")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
 
-[node name="Venice16" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer9/VBoxContainer" unique_id=831850133]
+[node name="Venice" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer9/VBoxContainer" unique_id=831850133]
 modulate = Color(1, 0.4, 0.8, 1)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_hd7a2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 38
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true

@@ -50,4 +50,4 @@ text = "  Same fonts, different tints and scales (font_color tint applied to all
 layout_mode = 2
 theme_override_constants/h_separation = 10
 theme_override_constants/v_separation = 10
-columns = 11
+columns = 12
