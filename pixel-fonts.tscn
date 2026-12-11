@@ -1,8 +1,9 @@
-[gd_scene format=4 uid="uid://d2frnrlkn0ral"]
+[gd_scene format=3 uid="uid://d2frnrlkn0ral"]
 
 [ext_resource type="Script" uid="uid://bcpdb3k36ji65" path="res://pixel_font.gd" id="1_h4q3r"]
 [ext_resource type="FontFile" uid="uid://bvrjq3f7muvwy" path="res://Font/Venice19.fnt" id="2_hd7a2"]
 [ext_resource type="FontFile" uid="uid://p27ycmru3ief" path="res://Font/Super14White.fnt" id="3_swfnt"]
+[ext_resource type="FontFile" uid="uid://bbe2llu3aqlv4" path="res://Font/Super14Black.fnt" id="3_usc2n"]
 
 [node name="Control" type="PanelContainer" unique_id=1921711658]
 anchors_preset = 15
@@ -28,6 +29,13 @@ layout_mode = 2
 [node name="SuperWhite" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1033663871]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_swfnt")
+theme_override_font_sizes/font_size = 28
+text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
+clip_text = true
+
+[node name="SuperBlack" type="Label" parent="CenterContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=330264345]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_usc2n")
 theme_override_font_sizes/font_size = 28
 text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis."
 clip_text = true
