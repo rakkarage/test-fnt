@@ -1,12 +1,458 @@
-[gd_scene load_steps=2 format=3 uid="uid://bsc4lem0des"]
+[gd_scene format=3 uid="uid://bsc4lem0des"]
 
-[ext_resource type="Script" path="res://scale_modes.gd" id="1_scale"]
+[ext_resource type="FontFile" uid="uid://bsc4le0disa" path="res://Font/scale_disabled/Venice19.fnt" id="1_dis0"]
+[ext_resource type="FontFile" uid="uid://bsc4le1inte" path="res://Font/scale_integer/Venice19.fnt" id="2_int1"]
+[ext_resource type="FontFile" uid="uid://bsc4le2frac" path="res://Font/scale_fractional/Venice19.fnt" id="3_frac2"]
 
-[node name="ScaleModes" type="Control"]
+[sub_resource type="StyleBoxFlat" id="4_panel"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.12, 0.12, 0.14, 1)
+
+[node name="ScaleModes" type="Control" unique_id=544778576]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_scale")
+
+[node name="Scroll" type="ScrollContainer" parent="." unique_id=1982783939]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Scroll" unique_id=1873744364]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Scroll/VBox" unique_id=1291720449]
+layout_mode = 2
+text = "Venice19 scaling_mode comparison (native size = 19 px)"
+
+[node name="Help" type="Label" parent="Scroll/VBox" unique_id=458267934]
+layout_mode = 2
+text = "Compare 29 px (1.53x) and 48 px (2.53x): 0 = native 19 px, 1 = crisp rounded step, 2 = stretched/blurry. At 19 / 38 / 76 px (1x / 2x / 4x) all three modes are identical."
+autowrap_mode = 3
+
+[node name="Sep0" type="HSeparator" parent="Scroll/VBox" unique_id=1580190916]
+layout_mode = 2
+
+[node name="Mode0Header" type="Label" parent="Scroll/VBox" unique_id=353440415]
+layout_mode = 2
+text = "0  Disabled - never scales"
+
+[node name="Mode0Note" type="Label" parent="Scroll/VBox" unique_id=722385077]
+layout_mode = 2
+text = "Glyphs stay at the native 19 px no matter what size you ask for."
+autowrap_mode = 3
+
+[node name="Mode0Row" type="HBoxContainer" parent="Scroll/VBox" unique_id=690699906]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Cell0_19" type="VBoxContainer" parent="Scroll/VBox/Mode0Row" unique_id=765271289]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_19" unique_id=1953795615]
+layout_mode = 2
+text = "asked: 19 px (1x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode0Row/Cell0_19" unique_id=436082481]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_19/Panel" unique_id=1406752632]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dis0")
+theme_override_font_sizes/font_size = 19
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_19" unique_id=131485924]
+layout_mode = 2
+text = "glyphs: 19 px (native)"
+
+[node name="Cell0_29" type="VBoxContainer" parent="Scroll/VBox/Mode0Row" unique_id=1436591004]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_29" unique_id=159217854]
+layout_mode = 2
+text = "asked: 29 px (1.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode0Row/Cell0_29" unique_id=1937259858]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_29/Panel" unique_id=2022626228]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dis0")
+theme_override_font_sizes/font_size = 29
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_29" unique_id=1818977662]
+layout_mode = 2
+text = "glyphs: 19 px (native)"
+
+[node name="Cell0_38" type="VBoxContainer" parent="Scroll/VBox/Mode0Row" unique_id=685427229]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_38" unique_id=989726234]
+layout_mode = 2
+text = "asked: 38 px (2x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode0Row/Cell0_38" unique_id=188361564]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_38/Panel" unique_id=335876131]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dis0")
+theme_override_font_sizes/font_size = 38
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_38" unique_id=194308285]
+layout_mode = 2
+text = "glyphs: 19 px (native)"
+
+[node name="Cell0_48" type="VBoxContainer" parent="Scroll/VBox/Mode0Row" unique_id=459868470]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_48" unique_id=373152198]
+layout_mode = 2
+text = "asked: 48 px (2.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode0Row/Cell0_48" unique_id=1015160095]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_48/Panel" unique_id=533027484]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dis0")
+theme_override_font_sizes/font_size = 48
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_48" unique_id=1548661125]
+layout_mode = 2
+text = "glyphs: 19 px (native)"
+
+[node name="Cell0_76" type="VBoxContainer" parent="Scroll/VBox/Mode0Row" unique_id=11229977]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_76" unique_id=464322251]
+layout_mode = 2
+text = "asked: 76 px (4x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode0Row/Cell0_76" unique_id=2147106462]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_76/Panel" unique_id=872977035]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dis0")
+theme_override_font_sizes/font_size = 76
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode0Row/Cell0_76" unique_id=1158680877]
+layout_mode = 2
+text = "glyphs: 19 px (native)"
+
+[node name="Sep1" type="HSeparator" parent="Scroll/VBox" unique_id=1442940580]
+layout_mode = 2
+
+[node name="Mode1Header" type="Label" parent="Scroll/VBox" unique_id=1095872711]
+layout_mode = 2
+text = "1  Enabled (Integer) - crisp steps"
+
+[node name="Mode1Note" type="Label" parent="Scroll/VBox" unique_id=503851402]
+layout_mode = 2
+text = "round(asked / 19): 29 -> 2x (38 px), 48 -> 3x (57 px). Crisp, but jumps in steps."
+autowrap_mode = 3
+
+[node name="Mode1Row" type="HBoxContainer" parent="Scroll/VBox" unique_id=1760622416]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Cell1_19" type="VBoxContainer" parent="Scroll/VBox/Mode1Row" unique_id=702866504]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_19" unique_id=2134605232]
+layout_mode = 2
+text = "asked: 19 px (1x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode1Row/Cell1_19" unique_id=1645318558]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_19/Panel" unique_id=433920925]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_int1")
+theme_override_font_sizes/font_size = 19
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_19" unique_id=1553310626]
+layout_mode = 2
+text = "glyphs: 19 px (1x)"
+
+[node name="Cell1_29" type="VBoxContainer" parent="Scroll/VBox/Mode1Row" unique_id=1291794134]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_29" unique_id=1287784652]
+layout_mode = 2
+text = "asked: 29 px (1.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode1Row/Cell1_29" unique_id=2070946012]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_29/Panel" unique_id=1585074362]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_int1")
+theme_override_font_sizes/font_size = 29
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_29" unique_id=1334409741]
+layout_mode = 2
+text = "glyphs: 38 px (2x)"
+
+[node name="Cell1_38" type="VBoxContainer" parent="Scroll/VBox/Mode1Row" unique_id=1987434337]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_38" unique_id=543875826]
+layout_mode = 2
+text = "asked: 38 px (2x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode1Row/Cell1_38" unique_id=782963108]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_38/Panel" unique_id=1384549141]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_int1")
+theme_override_font_sizes/font_size = 38
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_38" unique_id=860355986]
+layout_mode = 2
+text = "glyphs: 38 px (2x)"
+
+[node name="Cell1_48" type="VBoxContainer" parent="Scroll/VBox/Mode1Row" unique_id=1450101160]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_48" unique_id=1535581649]
+layout_mode = 2
+text = "asked: 48 px (2.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode1Row/Cell1_48" unique_id=2140303911]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_48/Panel" unique_id=282279876]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_int1")
+theme_override_font_sizes/font_size = 48
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_48" unique_id=1990713607]
+layout_mode = 2
+text = "glyphs: 57 px (3x)"
+
+[node name="Cell1_76" type="VBoxContainer" parent="Scroll/VBox/Mode1Row" unique_id=1794625596]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_76" unique_id=1935473043]
+layout_mode = 2
+text = "asked: 76 px (4x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode1Row/Cell1_76" unique_id=198986854]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_76/Panel" unique_id=1227921600]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_int1")
+theme_override_font_sizes/font_size = 76
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode1Row/Cell1_76" unique_id=1579338168]
+layout_mode = 2
+text = "glyphs: 76 px (4x)"
+
+[node name="Sep2" type="HSeparator" parent="Scroll/VBox" unique_id=908362120]
+layout_mode = 2
+
+[node name="Mode2Header" type="Label" parent="Scroll/VBox" unique_id=1953664653]
+layout_mode = 2
+text = "2  Enabled (Fractional) - Godot default"
+
+[node name="Mode2Note" type="Label" parent="Scroll/VBox" unique_id=1683535915]
+layout_mode = 2
+text = "asked / 19 exactly: 29 px = 1.53x, 48 px = 2.53x. Stretched and blurry."
+autowrap_mode = 3
+
+[node name="Mode2Row" type="HBoxContainer" parent="Scroll/VBox" unique_id=604983501]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="Cell2_19" type="VBoxContainer" parent="Scroll/VBox/Mode2Row" unique_id=1334843230]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_19" unique_id=1245046869]
+layout_mode = 2
+text = "asked: 19 px (1x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode2Row/Cell2_19" unique_id=1034303476]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_19/Panel" unique_id=1010047110]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_frac2")
+theme_override_font_sizes/font_size = 19
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_19" unique_id=1477036550]
+layout_mode = 2
+text = "glyphs: 19 px (sharp)"
+
+[node name="Cell2_29" type="VBoxContainer" parent="Scroll/VBox/Mode2Row" unique_id=175292817]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_29" unique_id=869911472]
+layout_mode = 2
+text = "asked: 29 px (1.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode2Row/Cell2_29" unique_id=1162431640]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_29/Panel" unique_id=1096068978]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_frac2")
+theme_override_font_sizes/font_size = 29
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_29" unique_id=1444638690]
+layout_mode = 2
+text = "glyphs: ~29 px (1.53x BLURRY)"
+
+[node name="Cell2_38" type="VBoxContainer" parent="Scroll/VBox/Mode2Row" unique_id=1034968086]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_38" unique_id=1609222997]
+layout_mode = 2
+text = "asked: 38 px (2x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode2Row/Cell2_38" unique_id=1049435637]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_38/Panel" unique_id=124964503]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_frac2")
+theme_override_font_sizes/font_size = 38
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_38" unique_id=540066443]
+layout_mode = 2
+text = "glyphs: 38 px (sharp)"
+
+[node name="Cell2_48" type="VBoxContainer" parent="Scroll/VBox/Mode2Row" unique_id=225794618]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_48" unique_id=705922840]
+layout_mode = 2
+text = "asked: 48 px (2.53x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode2Row/Cell2_48" unique_id=342379918]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_48/Panel" unique_id=1706732724]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_frac2")
+theme_override_font_sizes/font_size = 48
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_48" unique_id=258423642]
+layout_mode = 2
+text = "glyphs: ~48 px (2.53x BLURRY)"
+
+[node name="Cell2_76" type="VBoxContainer" parent="Scroll/VBox/Mode2Row" unique_id=1146193156]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Asked" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_76" unique_id=1895149695]
+layout_mode = 2
+text = "asked: 76 px (4x)"
+
+[node name="Panel" type="PanelContainer" parent="Scroll/VBox/Mode2Row/Cell2_76" unique_id=344848361]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("4_panel")
+
+[node name="Sample" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_76/Panel" unique_id=949746237]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_frac2")
+theme_override_font_sizes/font_size = 76
+text = "Sphinx 1234 !?."
+autowrap_mode = 2
+
+[node name="Expected" type="Label" parent="Scroll/VBox/Mode2Row/Cell2_76" unique_id=1362574068]
+layout_mode = 2
+text = "glyphs: 76 px (sharp)"
+
+[node name="FootNote" type="Label" parent="Scroll/VBox" unique_id=1073311052]
+layout_mode = 2
+text = "Demo project settings: texture filter = Linear, pixel snap = Off, to exaggerate mode 2 blur. The addon itself keeps Nearest + pixel snap."
+autowrap_mode = 3

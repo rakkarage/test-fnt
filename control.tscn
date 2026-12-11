@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dadejwah5ehwu"]
+
+[ext_resource type="FontFile" uid="uid://bvrjq3f7muvwy" path="res://Font/Venice19.fnt" id="1_0fbet"]
+
+[node name="Control" type="Control" unique_id=1611953402]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=451383216]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_0fbet")
+theme_override_font_sizes/font_size = 35
+text = "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh viverra non semper suscipit posuere a pede."
+autowrap_mode = 3
+clip_text = true

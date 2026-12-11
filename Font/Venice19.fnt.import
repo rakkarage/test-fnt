@@ -14,4 +14,4 @@ dest_files=["res://.godot/imported/Venice19.fnt-7ab38db5925284d96a6b5d9f9c00afdd
 
 fallbacks=[]
 compress=true
-scaling_mode=2
+scaling_mode=1

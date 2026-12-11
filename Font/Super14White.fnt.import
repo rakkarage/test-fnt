@@ -14,4 +14,4 @@ dest_files=["res://.godot/imported/Super14White.fnt-dfcb30415dd6784816134ca69b70
 
 fallbacks=[]
 compress=true
-scaling_mode=2
+scaling_mode=1
