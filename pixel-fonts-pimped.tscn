@@ -4,20 +4,10 @@
 [ext_resource type="FontFile" uid="uid://bjil4lgemfd0u" path="res://Font/Super15White.fnt" id="1_sw"]
 [ext_resource type="StyleBox" uid="uid://dnm6r57b7fer3" path="res://Paper.tres" id="2_8jnq5"]
 [ext_resource type="FontFile" uid="uid://bsnih0wxfp3tm" path="res://Font/Super15Black.fnt" id="2_sb"]
+[ext_resource type="StyleBox" uid="uid://b7lrws53xue7v" path="res://Panel.tres" id="3_cxppd"]
 [ext_resource type="FontFile" uid="uid://b7wt7ylv5msa6" path="res://Font/Venice20.fnt" id="3_ve"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8jnq5"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_light"]
-content_margin_left = 10.0
-content_margin_top = 10.0
-content_margin_right = 10.0
-content_margin_bottom = 10.0
-bg_color = Color(0.94, 0.93, 0.9, 0.96)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mee7m"]
 
 [node name="PixelFontsShowcase" type="Control" unique_id=1964108627]
 layout_mode = 3
@@ -27,56 +17,51 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="StoneBG" type="PanelContainer" parent="." unique_id=580371853]
+[node name="Panel" type="PanelContainer" parent="." unique_id=580371853]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_8jnq5")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mee7m")
 
-[node name="PaperBG" type="PanelContainer" parent="StoneBG" unique_id=324028583]
-layout_mode = 2
-
-[node name="VBox" type="VBoxContainer" parent="StoneBG/PaperBG" unique_id=1469992305]
+[node name="VBox" type="VBoxContainer" parent="Panel" unique_id=1469992305]
 layout_mode = 2
 theme_override_constants/separation = 8
 alignment = 1
 
-[node name="Title" type="Label" parent="StoneBG/PaperBG/VBox" unique_id=984562147]
+[node name="Title" type="Label" parent="Panel/VBox" unique_id=984562147]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.22, 0.18, 0.14, 1)
 theme_override_fonts/font = ExtResource("1_sw")
 theme_override_font_sizes/font_size = 45
 text = "PIXEL FONTS"
 horizontal_alignment = 1
 
-[node name="Subtitle" type="Label" parent="StoneBG/PaperBG/VBox" unique_id=1303348033]
+[node name="Subtitle" type="Label" parent="Panel/VBox" unique_id=1303348033]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.45, 0.4, 0.35, 1)
 theme_override_fonts/font = ExtResource("3_ve")
 theme_override_font_sizes/font_size = 20
 text = "crisp bitmap fonts for games and UI"
 horizontal_alignment = 1
 
-[node name="Columns" type="HBoxContainer" parent="StoneBG/PaperBG/VBox" unique_id=1835274384]
+[node name="Columns" type="HBoxContainer" parent="Panel/VBox" unique_id=1835274384]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 8
 
-[node name="LightPanel" type="PanelContainer" parent="StoneBG/PaperBG/VBox/Columns" unique_id=361028751]
+[node name="LightPanel" type="PanelContainer" parent="Panel/VBox/Columns" unique_id=361028751]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_light")
+theme_override_styles/panel = ExtResource("3_cxppd")
 
-[node name="VBox" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/LightPanel" unique_id=262507667]
+[node name="VBox" type="VBoxContainer" parent="Panel/VBox/Columns/LightPanel" unique_id=262507667]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="Header" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox" unique_id=1528577544]
+[node name="Header" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox" unique_id=1528577544]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.45, 0.4, 0.35, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -84,11 +69,11 @@ theme_override_font_sizes/font_size = 20
 text = "- on light -"
 horizontal_alignment = 1
 
-[node name="SW" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox" unique_id=1719732797]
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Columns/LightPanel/VBox" unique_id=1719732797]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/SW" unique_id=941072892]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/SW" unique_id=941072892]
 modulate = Color(0.62352943, 0.6901961, 1, 1)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.72, 0.28, 0.18, 1)
@@ -97,7 +82,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperWhite"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/SW" unique_id=438801264]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/SW" unique_id=438801264]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_sw")
 theme_override_font_sizes/font_size = 15
@@ -105,11 +90,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="SB" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox" unique_id=130373750]
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Columns/LightPanel/VBox" unique_id=130373750]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/SB" unique_id=55269356]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/SB" unique_id=55269356]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -117,7 +102,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperBlack"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/SB" unique_id=390251846]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/SB" unique_id=390251846]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -126,11 +111,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="VE" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox" unique_id=1623154242]
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Columns/LightPanel/VBox" unique_id=1623154242]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/VE" unique_id=481399314]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/VE" unique_id=481399314]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.18, 0.42, 0.38, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -138,7 +123,7 @@ theme_override_font_sizes/font_size = 40
 text = "Venice"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/LightPanel/VBox/VE" unique_id=708043224]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/LightPanel/VBox/VE" unique_id=708043224]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.18, 0.16, 0.14, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -147,18 +132,18 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="MidPanel" type="PanelContainer" parent="StoneBG/PaperBG/VBox/Columns" unique_id=465264899]
+[node name="MidPanel" type="PanelContainer" parent="Panel/VBox/Columns" unique_id=465264899]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = ExtResource("2_8jnq5")
 
-[node name="VBox" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/MidPanel" unique_id=1414578826]
+[node name="VBox" type="VBoxContainer" parent="Panel/VBox/Columns/MidPanel" unique_id=1414578826]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="Header" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox" unique_id=2070575860]
+[node name="Header" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox" unique_id=2070575860]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.45, 0.4, 0.35, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -166,11 +151,11 @@ theme_override_font_sizes/font_size = 20
 text = "- on paper -"
 horizontal_alignment = 1
 
-[node name="SW" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox" unique_id=1051663127]
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Columns/MidPanel/VBox" unique_id=1051663127]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/SW" unique_id=1888596575]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/SW" unique_id=1888596575]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.72, 0.28, 0.18, 1)
 theme_override_fonts/font = ExtResource("1_sw")
@@ -178,7 +163,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperWhite"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/SW" unique_id=919645237]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/SW" unique_id=919645237]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.2, 0.18, 0.16, 1)
 theme_override_fonts/font = ExtResource("1_sw")
@@ -187,11 +172,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="SB" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox" unique_id=2136634967]
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Columns/MidPanel/VBox" unique_id=2136634967]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/SB" unique_id=534515928]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/SB" unique_id=534515928]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -199,7 +184,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperBlack"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/SB" unique_id=184242826]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/SB" unique_id=184242826]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -208,11 +193,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="VE" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox" unique_id=1844842049]
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Columns/MidPanel/VBox" unique_id=1844842049]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/VE" unique_id=1838439586]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/VE" unique_id=1838439586]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.18, 0.42, 0.38, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -220,7 +205,7 @@ theme_override_font_sizes/font_size = 40
 text = "Venice"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/MidPanel/VBox/VE" unique_id=459912941]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/MidPanel/VBox/VE" unique_id=459912941]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.2, 0.18, 0.16, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -229,18 +214,18 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="DarkPanel" type="PanelContainer" parent="StoneBG/PaperBG/VBox/Columns" unique_id=1374238379]
+[node name="DarkPanel" type="PanelContainer" parent="Panel/VBox/Columns" unique_id=1374238379]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = ExtResource("1_hxnn6")
 
-[node name="VBox" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel" unique_id=1046170116]
+[node name="VBox" type="VBoxContainer" parent="Panel/VBox/Columns/DarkPanel" unique_id=1046170116]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="Header" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox" unique_id=1051892581]
+[node name="Header" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox" unique_id=1051892581]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.7, 0.7, 0.68, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -248,11 +233,11 @@ theme_override_font_sizes/font_size = 20
 text = "- on dark -"
 horizontal_alignment = 1
 
-[node name="SW" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox" unique_id=539117738]
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Columns/DarkPanel/VBox" unique_id=539117738]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/SW" unique_id=1064150295]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/SW" unique_id=1064150295]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.84, 0.45, 1)
 theme_override_fonts/font = ExtResource("1_sw")
@@ -260,7 +245,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperWhite"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/SW" unique_id=1449678578]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/SW" unique_id=1449678578]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
 theme_override_fonts/font = ExtResource("1_sw")
@@ -269,11 +254,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="SB" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox" unique_id=833635031]
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Columns/DarkPanel/VBox" unique_id=833635031]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/SB" unique_id=2070098411]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/SB" unique_id=2070098411]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -281,7 +266,7 @@ theme_override_font_sizes/font_size = 30
 text = "SuperBlack"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/SB" unique_id=505158062]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/SB" unique_id=505158062]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
 theme_override_fonts/font = ExtResource("2_sb")
@@ -290,11 +275,11 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="VE" type="VBoxContainer" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox" unique_id=1477186126]
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Columns/DarkPanel/VBox" unique_id=1477186126]
 layout_mode = 2
 theme_override_constants/separation = 2
 
-[node name="Name" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/VE" unique_id=1312167675]
+[node name="Name" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/VE" unique_id=1312167675]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.55, 0.92, 0.86, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -302,7 +287,7 @@ theme_override_font_sizes/font_size = 40
 text = "Venice"
 horizontal_alignment = 1
 
-[node name="Sample" type="Label" parent="StoneBG/PaperBG/VBox/Columns/DarkPanel/VBox/VE" unique_id=1856611453]
+[node name="Sample" type="Label" parent="Panel/VBox/Columns/DarkPanel/VBox/VE" unique_id=1856611453]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
 theme_override_fonts/font = ExtResource("3_ve")
@@ -311,9 +296,8 @@ text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="Footer" type="Label" parent="StoneBG/PaperBG/VBox" unique_id=1317479521]
+[node name="Footer" type="Label" parent="Panel/VBox" unique_id=1317479521]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.45, 0.4, 0.35, 1)
 theme_override_fonts/font = ExtResource("3_ve")
 theme_override_font_sizes/font_size = 20
 text = ".fnt + .png  -  pixel-perfect  -  Godot 4 ready"
