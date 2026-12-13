@@ -34,20 +34,19 @@ layout_mode = 2
 theme_override_constants/separation = 6
 alignment = 1
 
+[node name="Footer" type="Label" parent="Panel/VBox" unique_id=306108964]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 30
+text = "Three pixel-perfect bitmap .fnt and .png"
+horizontal_alignment = 1
+
 [node name="Title" type="Label" parent="Panel/VBox" unique_id=2143371998]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 80
 text = "PIXEL FONTS"
-horizontal_alignment = 1
-
-[node name="Subtitle" type="Label" parent="Panel/VBox" unique_id=745123572]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
-theme_override_fonts/font = ExtResource("2_vgoqr")
-theme_override_font_sizes/font_size = 30
-text = "Three pixel-perfect bitmap fonts."
 horizontal_alignment = 1
 
 [node name="Rows" type="VBoxContainer" parent="Panel/VBox" unique_id=1225541362]
@@ -363,11 +362,3 @@ theme_override_font_sizes/font_size = 30
 text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
-
-[node name="Footer" type="Label" parent="Panel/VBox" unique_id=306108964]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
-theme_override_fonts/font = ExtResource("2_vgoqr")
-theme_override_font_sizes/font_size = 30
-text = ".fnt & .png"
-horizontal_alignment = 1
