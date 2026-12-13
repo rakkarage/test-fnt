@@ -7,17 +7,6 @@
 [ext_resource type="StyleBox" uid="uid://dnm6r57b7fer3" path="res://Paper.tres" id="5_liw6a"]
 [ext_resource type="StyleBox" uid="uid://bsndf4b0imts3" path="res://Stone.tres" id="6_cm8pw"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dark"]
-content_margin_left = 10.0
-content_margin_top = 8.0
-content_margin_right = 10.0
-content_margin_bottom = 8.0
-bg_color = Color(0.141176, 0.141176, 0.160784, 0.96)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
-
 [node name="PixelFontsShowcase" type="Control" unique_id=1046871739]
 layout_mode = 3
 anchors_preset = 15
@@ -26,15 +15,19 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Panel" type="PanelContainer" parent="." unique_id=641425152]
+[node name="Panel" type="MarginContainer" parent="." unique_id=268259230]
 self_modulate = Color(0.23137255, 0.2627451, 0.32156864, 1)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = 3.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = ExtResource("1_j3maa")
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
 
 [node name="VBox" type="VBoxContainer" parent="Panel" unique_id=296675223]
 layout_mode = 2
@@ -45,7 +38,7 @@ alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 60
+theme_override_font_sizes/font_size = 80
 text = "PIXEL FONTS"
 horizontal_alignment = 1
 
@@ -294,9 +287,10 @@ horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="DarkRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1381396891]
+self_modulate = Color(0.23137255, 0.2627451, 0.32156864, 1)
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_dark")
+theme_override_styles/panel = ExtResource("1_j3maa")
 
 [node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/DarkRow" unique_id=2039910340]
 layout_mode = 2
