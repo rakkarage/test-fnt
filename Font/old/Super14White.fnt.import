@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://p27ycmru3ief"
+path="res://.godot/imported/Super14White.fnt-fc2f2bdf5f749125ab4ac6753c341d3f.fontdata"
+
+[deps]
+
+source_file="res://Font/old/Super14White.fnt"
+dest_files=["res://.godot/imported/Super14White.fnt-fc2f2bdf5f749125ab4ac6753c341d3f.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=1

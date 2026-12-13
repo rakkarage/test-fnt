@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dadejwah5ehwu"]
 
-[ext_resource type="FontFile" uid="uid://bvrjq3f7muvwy" path="res://Font/Venice19.fnt" id="1_0fbet"]
+[ext_resource type="FontFile" uid="uid://bvrjq3f7muvwy" path="res://Font/old/Venice19.fnt" id="1_0fbet"]
 
 [node name="Control" type="Control" unique_id=1611953402]
 layout_mode = 3

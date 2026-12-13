@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://bbe2llu3aqlv4"
+path="res://.godot/imported/Super14Black.fnt-8c8d9c73c3e9228b22283de5640b0657.fontdata"
+
+[deps]
+
+source_file="res://Font/old/Super14Black.fnt"
+dest_files=["res://.godot/imported/Super14Black.fnt-8c8d9c73c3e9228b22283de5640b0657.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=1
