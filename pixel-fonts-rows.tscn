@@ -1,0 +1,448 @@
+[gd_scene format=3 uid="uid://ppfmekmdyxvj"]
+
+[ext_resource type="StyleBox" uid="uid://b7lrws53xue7v" path="res://Panel.tres" id="1_j3maa"]
+[ext_resource type="FontFile" uid="uid://bjil4lgemfd0u" path="res://Font/Super15White.fnt" id="2_vgoqr"]
+[ext_resource type="FontFile" uid="uid://b7wt7ylv5msa6" path="res://Font/Venice20.fnt" id="3_dr88j"]
+[ext_resource type="FontFile" uid="uid://bsnih0wxfp3tm" path="res://Font/Super15Black.fnt" id="4_1jjpp"]
+[ext_resource type="StyleBox" uid="uid://dnm6r57b7fer3" path="res://Paper.tres" id="5_liw6a"]
+[ext_resource type="StyleBox" uid="uid://bsndf4b0imts3" path="res://Stone.tres" id="6_cm8pw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dark"]
+content_margin_left = 10.0
+content_margin_top = 8.0
+content_margin_right = 10.0
+content_margin_bottom = 8.0
+bg_color = Color(0.141176, 0.141176, 0.160784, 0.96)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lightchip"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+bg_color = Color(0.94, 0.93, 0.9, 0.96)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="PixelFontsShowcase" type="Control" unique_id=1046871739]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=641425152]
+self_modulate = Color(0.23137255, 0.2627451, 0.32156864, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_j3maa")
+
+[node name="VBox" type="VBoxContainer" parent="Panel" unique_id=296675223]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Title" type="Label" parent="Panel/VBox" unique_id=2143371998]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 45
+text = "PIXEL FONTS"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Panel/VBox" unique_id=745123572]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "crisp bitmap fonts for games and UI"
+horizontal_alignment = 1
+
+[node name="Rows" type="VBoxContainer" parent="Panel/VBox" unique_id=1225541362]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+
+[node name="LightRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1636821858]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = ExtResource("1_j3maa")
+
+[node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/LightRow" unique_id=495453428]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Header" type="Label" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1051859156]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "- on light -"
+horizontal_alignment = 1
+
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1526669907]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SW" unique_id=1949566365]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 30
+text = "SuperWhite"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SW" unique_id=2005789218]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1493426122]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SB" unique_id=2033683554]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 30
+text = "SuperBlack"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SB" unique_id=1043059749]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1294496469]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/VE" unique_id=144117080]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 40
+text = "Venice"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/VE" unique_id=132763513]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PaperRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1687945679]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = ExtResource("5_liw6a")
+
+[node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/PaperRow" unique_id=1417089863]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Header" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=1289566118]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.4, 0.35, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "- on paper -"
+horizontal_alignment = 1
+
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=643925795]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SW" unique_id=529537737]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.28, 0.18, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 30
+text = "SuperWhite"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SW" unique_id=932708176]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.18, 0.16, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=1120352008]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SB" unique_id=1228195815]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 30
+text = "SuperBlack"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SB" unique_id=50794390]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=1431605671]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/VE" unique_id=535961441]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.18, 0.42, 0.38, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 40
+text = "Venice"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/VE" unique_id=583398899]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.18, 0.16, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="StoneRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1903871051]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = ExtResource("6_cm8pw")
+
+[node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/StoneRow" unique_id=204937950]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Header" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=335624041]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8, 0.8, 0.78, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "- on stone -"
+horizontal_alignment = 1
+
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=46763280]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SW" unique_id=1642549791]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.45, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 30
+text = "SuperWhite"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SW" unique_id=1316786092]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=348614008]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SB" unique_id=1345443274]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 30
+text = "SuperBlack"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SB" unique_id=1884447488]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.75)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=640362715]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/VE" unique_id=797450090]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.92, 0.86, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 40
+text = "Venice"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/VE" unique_id=134075480]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="DarkRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1381396891]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_dark")
+
+[node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/DarkRow" unique_id=2039910340]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Header" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=1775494597]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.68, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "- on dark -"
+horizontal_alignment = 1
+
+[node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=1639090231]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SW" unique_id=590493801]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.45, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 30
+text = "SuperWhite"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SW" unique_id=1147580585]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
+theme_override_fonts/font = ExtResource("2_vgoqr")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="SBWrap" type="PanelContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=1266220006]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_lightchip")
+
+[node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox/SBWrap" unique_id=671481702]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SBWrap/SB" unique_id=351340135]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 30
+text = "SuperBlack"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SBWrap/SB" unique_id=1906105239]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 0.85)
+theme_override_fonts/font = ExtResource("4_1jjpp")
+theme_override_font_sizes/font_size = 15
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=805618747]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/VE" unique_id=1209941675]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.92, 0.86, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 40
+text = "Venice"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/VE" unique_id=1692463914]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.93, 0.92, 0.88, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Footer" type="Label" parent="Panel/VBox" unique_id=306108964]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
+theme_override_fonts/font = ExtResource("3_dr88j")
+theme_override_font_sizes/font_size = 20
+text = ".fnt + .png  -  pixel-perfect  -  Godot 4 ready"
+horizontal_alignment = 1
