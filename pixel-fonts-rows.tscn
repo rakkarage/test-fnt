@@ -31,10 +31,9 @@ theme_override_constants/margin_bottom = 8
 
 [node name="VBox" type="VBoxContainer" parent="Panel" unique_id=296675223]
 layout_mode = 2
-theme_override_constants/separation = 6
 alignment = 1
 
-[node name="Footer" type="Label" parent="Panel/VBox" unique_id=306108964]
+[node name="Header" type="Label" parent="Panel/VBox" unique_id=306108964]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_1jjpp")
 theme_override_font_sizes/font_size = 30
@@ -45,14 +44,13 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 60
 text = "PIXEL FONTS"
 horizontal_alignment = 1
 
 [node name="Rows" type="VBoxContainer" parent="Panel/VBox" unique_id=1225541362]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 6
 
 [node name="LightRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1636821858]
 layout_mode = 2
@@ -62,20 +60,18 @@ theme_override_styles/panel = ExtResource("1_j3maa")
 [node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/LightRow" unique_id=495453428]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_constants/separation = 8
 alignment = 1
 
 [node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1526669907]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SW" unique_id=1949566365]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 60
-text = "SuperWhite"
+text = "Super15White"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SW" unique_id=2005789218]
@@ -90,14 +86,13 @@ autowrap_mode = 2
 [node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1493426122]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SB" unique_id=2033683554]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_1jjpp")
 theme_override_font_sizes/font_size = 60
-text = "SuperBlack"
+text = "Super15Black"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/SB" unique_id=1043059749]
@@ -112,14 +107,13 @@ autowrap_mode = 2
 [node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/LightRow/HBox" unique_id=1294496469]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/VE" unique_id=144117080]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
-text = "Venice"
+theme_override_font_sizes/font_size = 60
+text = "Venice20"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/LightRow/HBox/VE" unique_id=132763513]
@@ -139,20 +133,18 @@ theme_override_styles/panel = ExtResource("5_liw6a")
 [node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/PaperRow" unique_id=1417089863]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_constants/separation = 8
 alignment = 1
 
 [node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=643925795]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SW" unique_id=529537737]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 60
-text = "SuperWhite"
+text = "Super15White"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SW" unique_id=932708176]
@@ -167,14 +159,13 @@ autowrap_mode = 2
 [node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=1120352008]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SB" unique_id=1228195815]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_1jjpp")
 theme_override_font_sizes/font_size = 60
-text = "SuperBlack"
+text = "Super15Black"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/SB" unique_id=50794390]
@@ -189,21 +180,20 @@ autowrap_mode = 2
 [node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/PaperRow/HBox" unique_id=1431605671]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/VE" unique_id=535961441]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
-text = "Venice"
+theme_override_font_sizes/font_size = 60
+text = "Venice20"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/PaperRow/HBox/VE" unique_id=583398899]
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 40
 text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
@@ -216,20 +206,18 @@ theme_override_styles/panel = ExtResource("6_cm8pw")
 [node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/StoneRow" unique_id=204937950]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_constants/separation = 8
 alignment = 1
 
 [node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=46763280]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SW" unique_id=1642549791]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 60
-text = "SuperWhite"
+text = "Super15White"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SW" unique_id=1316786092]
@@ -244,14 +232,13 @@ autowrap_mode = 2
 [node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=348614008]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SB" unique_id=1345443274]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_1jjpp")
 theme_override_font_sizes/font_size = 60
-text = "SuperBlack"
+text = "Super15Black"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/SB" unique_id=1884447488]
@@ -266,21 +253,20 @@ autowrap_mode = 2
 [node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/StoneRow/HBox" unique_id=640362715]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/VE" unique_id=797450090]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
-text = "Venice"
+theme_override_font_sizes/font_size = 60
+text = "Venice20"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/StoneRow/HBox/VE" unique_id=134075480]
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 40
 text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
@@ -294,20 +280,18 @@ theme_override_styles/panel = ExtResource("1_j3maa")
 [node name="HBox" type="HBoxContainer" parent="Panel/VBox/Rows/DarkRow" unique_id=2039910340]
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_constants/separation = 8
 alignment = 1
 
 [node name="SW" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=1639090231]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SW" unique_id=590493801]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 60
-text = "SuperWhite"
+text = "Super15White"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SW" unique_id=1147580585]
@@ -322,14 +306,13 @@ autowrap_mode = 2
 [node name="SB" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=671481702]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SB" unique_id=351340135]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_1jjpp")
 theme_override_font_sizes/font_size = 60
-text = "SuperBlack"
+text = "Super15Black"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/SB" unique_id=1906105239]
@@ -344,21 +327,20 @@ autowrap_mode = 2
 [node name="VE" type="VBoxContainer" parent="Panel/VBox/Rows/DarkRow/HBox" unique_id=805618747]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 2
 alignment = 1
 
 [node name="Name" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/VE" unique_id=1209941675]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
-text = "Venice"
+theme_override_font_sizes/font_size = 60
+text = "Venice20"
 horizontal_alignment = 1
 
 [node name="Sample" type="Label" parent="Panel/VBox/Rows/DarkRow/HBox/VE" unique_id=1692463914]
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 40
 text = "The quick brown fox jumps over the lazy dog."
 horizontal_alignment = 1
 autowrap_mode = 2
