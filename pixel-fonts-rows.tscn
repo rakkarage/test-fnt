@@ -47,7 +47,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 30
-text = "crisp bitmap fonts for games and UI"
+text = "Three pixel-perfect bitmap fonts."
 horizontal_alignment = 1
 
 [node name="Rows" type="VBoxContainer" parent="Panel/VBox" unique_id=1225541362]
@@ -287,7 +287,7 @@ horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="DarkRow" type="PanelContainer" parent="Panel/VBox/Rows" unique_id=1381396891]
-self_modulate = Color(0.23137255, 0.2627451, 0.32156864, 1)
+self_modulate = Color(0.12156863, 0.12156863, 0.12156863, 1)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = ExtResource("1_j3maa")
@@ -369,5 +369,5 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("2_vgoqr")
 theme_override_font_sizes/font_size = 30
-text = ".fnt + .png  -  pixel-perfect  -  Godot 4 ready"
+text = ".fnt & .png"
 horizontal_alignment = 1
