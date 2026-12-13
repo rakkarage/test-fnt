@@ -38,7 +38,7 @@ alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62352943, 0.6901961, 1, 1)
 theme_override_fonts/font = ExtResource("3_dr88j")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 40
 text = "PIXEL FONTS"
 horizontal_alignment = 1
 
