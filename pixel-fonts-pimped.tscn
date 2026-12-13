@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://hc1jhfjkpurs"]
+
+[ext_resource type="StyleBox" uid="uid://bsndf4b0imts3" path="res://Stone.tres" id="1_hxnn6"]
+[ext_resource type="FontFile" uid="uid://bjil4lgemfd0u" path="res://Font/Super15White.fnt" id="1_sw"]
+[ext_resource type="StyleBox" uid="uid://dnm6r57b7fer3" path="res://Paper.tres" id="2_8jnq5"]
+[ext_resource type="FontFile" uid="uid://bsnih0wxfp3tm" path="res://Font/Super15Black.fnt" id="2_sb"]
+[ext_resource type="FontFile" uid="uid://b7wt7ylv5msa6" path="res://Font/Venice20.fnt" id="3_ve"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_divider"]
+bg_color = Color(0.94902, 0.854902, 0.560784, 0.55)
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[node name="PixelFontsShowcase" type="Control" unique_id=1113639300]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=2006885430]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0509804, 0.0588235, 0.0823529, 1)
+
+[node name="GlowTop" type="ColorRect" parent="." unique_id=1332266716]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 4.0
+grow_horizontal = 2
+color = Color(0.94902, 0.780392, 0.360784, 0.85)
+
+[node name="GlowBottom" type="ColorRect" parent="." unique_id=734391360]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -4.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.94902, 0.780392, 0.360784, 0.85)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1915727070]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Frame" type="PanelContainer" parent="Center" unique_id=1460783206]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("1_hxnn6")
+
+[node name="PanelContainer" type="PanelContainer" parent="Center/Frame" unique_id=319045402]
+layout_mode = 2
+theme_override_styles/panel = ExtResource("2_8jnq5")
+
+[node name="VBox" type="VBoxContainer" parent="Center/Frame/PanelContainer" unique_id=316542880]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Frame/PanelContainer/VBox" unique_id=1055098341]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.960784, 0.937255, 0.878431, 1)
+theme_override_fonts/font = ExtResource("1_sw")
+theme_override_font_sizes/font_size = 75
+text = "PIXEL FONTS"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Center/Frame/PanelContainer/VBox" unique_id=1614603068]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.607843, 0.639216, 0.713726, 1)
+theme_override_fonts/font = ExtResource("3_ve")
+theme_override_font_sizes/font_size = 20
+text = "crisp bitmap fonts for games and UI"
+horizontal_alignment = 1
+
+[node name="DividerWrap" type="CenterContainer" parent="Center/Frame/PanelContainer/VBox" unique_id=433657062]
+layout_mode = 2
+
+[node name="Divider" type="Panel" parent="Center/Frame/PanelContainer/VBox/DividerWrap" unique_id=404894285]
+custom_minimum_size = Vector2(420, 2)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_divider")
+
+[node name="SpacerTop" type="Control" parent="Center/Frame/PanelContainer/VBox" unique_id=1913143503]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="SuperWhiteBlock" type="VBoxContainer" parent="Center/Frame/PanelContainer/VBox" unique_id=1999790378]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperWhiteBlock" unique_id=150561490]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.839216, 0.431373, 1)
+theme_override_fonts/font = ExtResource("1_sw")
+theme_override_font_sizes/font_size = 30
+text = "SuperWhite"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperWhiteBlock" unique_id=669255310]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.937255, 0.909804, 1)
+theme_override_fonts/font = ExtResource("1_sw")
+theme_override_font_sizes/font_size = 30
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+
+[node name="Glyphs" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperWhiteBlock" unique_id=1440619675]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.721569, 0.741176, 0.784314, 1)
+theme_override_fonts/font = ExtResource("1_sw")
+theme_override_font_sizes/font_size = 30
+text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ  0123456789  !?@#$%"
+horizontal_alignment = 1
+
+[node name="SuperBlackBlock" type="VBoxContainer" parent="Center/Frame/PanelContainer/VBox" unique_id=310456870]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperBlackBlock" unique_id=945579367]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.984314, 0.521569, 0.607843, 1)
+theme_override_fonts/font = ExtResource("2_sb")
+theme_override_font_sizes/font_size = 30
+text = "SuperBlack"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperBlackBlock" unique_id=1423959562]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.984314, 0.521569, 0.607843, 1)
+theme_override_fonts/font = ExtResource("2_sb")
+theme_override_font_sizes/font_size = 30
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+
+[node name="Glyphs" type="Label" parent="Center/Frame/PanelContainer/VBox/SuperBlackBlock" unique_id=1425223772]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.760784, 0.478431, 0.521569, 1)
+theme_override_fonts/font = ExtResource("2_sb")
+theme_override_font_sizes/font_size = 30
+text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ  0123456789  !?@#$%"
+horizontal_alignment = 1
+
+[node name="VeniceBlock" type="VBoxContainer" parent="Center/Frame/PanelContainer/VBox" unique_id=1373321425]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Name" type="Label" parent="Center/Frame/PanelContainer/VBox/VeniceBlock" unique_id=1595667333]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.490196, 0.901961, 0.839216, 1)
+theme_override_fonts/font = ExtResource("3_ve")
+theme_override_font_sizes/font_size = 40
+text = "Venice"
+horizontal_alignment = 1
+
+[node name="Sample" type="Label" parent="Center/Frame/PanelContainer/VBox/VeniceBlock" unique_id=301856118]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.901961, 0.956863, 0.945098, 1)
+theme_override_fonts/font = ExtResource("3_ve")
+theme_override_font_sizes/font_size = 40
+text = "The quick brown fox jumps over the lazy dog."
+horizontal_alignment = 1
+
+[node name="Glyphs" type="Label" parent="Center/Frame/PanelContainer/VBox/VeniceBlock" unique_id=360084042]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.576471, 0.741176, 0.729412, 1)
+theme_override_fonts/font = ExtResource("3_ve")
+theme_override_font_sizes/font_size = 40
+text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ  0123456789  !?@#$%"
+horizontal_alignment = 1
+
+[node name="SpacerBottom" type="Control" parent="Center/Frame/PanelContainer/VBox" unique_id=807371152]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="DividerWrap2" type="CenterContainer" parent="Center/Frame/PanelContainer/VBox" unique_id=346664748]
+layout_mode = 2
+
+[node name="Divider2" type="Panel" parent="Center/Frame/PanelContainer/VBox/DividerWrap2" unique_id=742262116]
+custom_minimum_size = Vector2(420, 2)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_divider")
+
+[node name="Footer" type="Label" parent="Center/Frame/PanelContainer/VBox" unique_id=1381586305]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.552941, 0.580392, 0.647059, 1)
+theme_override_fonts/font = ExtResource("3_ve")
+theme_override_font_sizes/font_size = 20
+text = ".fnt + .png  •  pixel-perfect  •  Godot 4 ready"
+horizontal_alignment = 1
